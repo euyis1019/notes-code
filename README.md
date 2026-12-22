@@ -8,6 +8,7 @@ Each post lives in its own dated subdirectory and shares the common matplotlib h
 
 | Date | Post | Directory | Highlights |
 | :--- | :--- | :--- | :--- |
+| 2026-12 | [训练优化中，权重范数到底重不重要？从 Scale Invariance 到有效学习率](https://notes.ifguo1019.com/posts/scale-invariance-to-elr/) ([EN](https://notes.ifguo1019.com/en/posts/scale-invariance-to-elr/)) | [`2026-12-scale-invariance-elr/`](2026-12-scale-invariance-elr/) | Analytic spherical step geometry, WSD discrete norm/ELR dynamics (No WD / Constant WD / Scaled WD / Hyperball), and scale-invariant Adam high-frequency oscillation breakdown |
 | 2026-12 | [Weight Space 中的矩阵几何：Model Merging 视角](https://notes.ifguo1019.com/posts/weight-matrix-merging/) ([EN](https://notes.ifguo1019.com/en/posts/weight-matrix-merging/)) | [`2026-12-weight-matrix-merging/`](2026-12-weight-matrix-merging/) | Real CLIP ViT-B/32 (8-task) spectral shaping & activation-metric plots; standalone NumPy operator verifications (TSV-M, Iso-C, Subspace Boost, SVC, ESM $\equiv$ SVD-LLM, SWUDI, $SO(2)$ Cayley) |
 
 ## Quickstart
