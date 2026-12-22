@@ -1,8 +1,10 @@
 # Scale Invariance, Weight Norm, and Effective Learning Rate (ELR)
 
-Companion simulation and figure-generation code for the blog post:
+Companion simulation and figure-generation code for the three-part blog series:
 
-- **ZH**: `https://notes.ifguo1019.com/posts/scale-invariance-to-elr/`
+- **Part I**: `https://notes.ifguo1019.com/posts/scale-invariance-to-elr-1/`
+- **Part II**: `https://notes.ifguo1019.com/posts/scale-invariance-to-elr-2/`
+- **Part III**: `https://notes.ifguo1019.com/posts/scale-invariance-to-elr-3/`
 
 ## Contents
 
